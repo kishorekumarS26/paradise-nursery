@@ -1,16 +1,118 @@
-# React + Vite
+# 🌿 Paradise Nursery – Online Plant Shopping Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
 
-Currently, two official plugins are available:
+Paradise Nursery is a React-based online plant shopping application designed to provide users with a simple and enjoyable plant-shopping experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application allows users to explore different varieties of houseplants, view product details, and add their favourite plants to a shopping cart. It features a clean, nature-inspired user interface with a green theme.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Landing Page:** Attractive homepage with Paradise Nursery branding and a Get Started button.
+- **About Us:** Information about the company, its mission, and its plant collection.
+- **Plant Categories:** Browse plants grouped into three categories:
+  - Air Purifying Plants
+  - Succulent Plants
+  - Flowering Plants
+- **Product Listing:** Displays plant images, names, and prices.
+- **Add to Cart:** Add plants to the shopping cart with interactive buttons.
+- **Shopping Cart:** Manage selected plants and their quantities.
+- **Dynamic Cart Count:** Displays the total number of items in the cart.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Development server and build tool |
+| Redux Toolkit | Shopping cart state management |
+| React Redux | Connecting Redux with React |
+| React Router DOM | Page navigation |
+| CSS3 | Styling and responsive design |
+| JavaScript | Application functionality |
+
+## Project Structure
+
+```text
+paradise-nursery/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── AboutUs.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── ProductList.jsx
+│   │   └── CartItem.jsx
+│   │
+│   ├── redux/
+│   │   ├── CartSlice.jsx
+│   │   └── Store.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/kishorekumarS26/paradise-nursery.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd paradise-nursery
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open the application**
+
+Visit the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## Shopping Cart State Management
+
+Redux Toolkit is used to manage the shopping cart globally.
+
+The CartSlice includes actions for:
+
+- Adding products to the cart.
+- Removing products from the cart.
+- Increasing product quantities.
+- Decreasing product quantities.
+- Clearing the shopping cart.
+
+## Project Objective
+
+The main objective of Paradise Nursery is to apply React, Redux Toolkit, and frontend development concepts to create a functional e-commerce application with interactive shopping cart features and user-friendly navigation.
+
+---
+
+**Project Name:** Paradise Nursery
+
+**Project Type:** Online Plant Shopping Application
+
+**Developed Using:** React.js, Redux Toolkit, JavaScript, and CSS3
